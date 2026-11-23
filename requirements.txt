@@ -1,0 +1,6 @@
+ipykernel
+ipywidgets
+jupyter
+matplotlib
+numpy
+pandas

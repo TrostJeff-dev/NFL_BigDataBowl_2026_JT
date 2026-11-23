@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# These files exceed GitHub's 100 MB per-file limit.
+/game_tracking_2023.csv
+/game_tracking_2024.csv
+/game_tracking_2025.csv
+/player_play.csv
